@@ -1,0 +1,6 @@
+ n  depth  G    eps_bar  circ | F_stat  gap_stat | F_last3 gap_last3 |  Delta    SE     z   | dF=F_last3-F_stat
+ 6   18   153  0.00261   20 | 0.6881  0.0168  | 0.6805  0.0393   | +0.0225  0.0024    9.3 | -0.0076
+ 8   24   276  0.00145   10 | 0.6833  0.0204  | 0.6759  0.0519   | +0.0315  0.0025   12.8 | -0.0073
+10   30   435  0.00092    8 | 0.6801  0.0148  | 0.6742  0.0459   | +0.0311  0.0037    8.4 | -0.0059
+
+H5 check: Delta(10)=+0.0311, Delta(6)=+0.0225, ratio=1.38  | falsified if Delta(10)<0.005 or ratio<0.5: False; within factor 2: True

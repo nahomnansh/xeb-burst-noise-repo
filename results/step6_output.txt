@@ -1,0 +1,16 @@
+probs done 83 s
+
+===== M = 10,000 shots/circuit, 500 replicate experiments =====
+stat : bias=-0.00027  sd(per-circuit XEB)=0.0129  theory sd=0.0129 | exact gap>5%: 30% of circuits; sampled gap>5%: 36.2%; spurious(exact<5%, sampled>5%): 15.4%
+last3: bias=-0.00007  sd(per-circuit XEB)=0.0126  theory sd=0.0129 | exact gap>5%: 90% of circuits; sampled gap>5%: 86.3%; spurious(exact<5%, sampled>5%): 3.6%
+experiment-level: exact Delta=+0.0653 | Delta_hat mean=+0.0657 sd=0.0080  z=8.2 | share(Delta_hat>=0.01)=100.0%  share(Delta_hat<=0)=0.0%  | gap_hat stat=0.0379 last3=0.1037
+
+===== M = 100,000 shots/circuit, 500 replicate experiments =====
+stat : bias=+0.00003  sd(per-circuit XEB)=0.0041  theory sd=0.0041 | exact gap>5%: 30% of circuits; sampled gap>5%: 35.0%; spurious(exact<5%, sampled>5%): 8.0%
+last3: bias=+0.00002  sd(per-circuit XEB)=0.0042  theory sd=0.0041 | exact gap>5%: 90% of circuits; sampled gap>5%: 91.2%; spurious(exact<5%, sampled>5%): 2.2%
+experiment-level: exact Delta=+0.0653 | Delta_hat mean=+0.0653 sd=0.0027  z=24.0 | share(Delta_hat>=0.01)=100.0%  share(Delta_hat<=0)=0.0%  | gap_hat stat=0.0385 last3=0.1038
+
+===== M = 1,000,000 shots/circuit, 500 replicate experiments =====
+stat : bias=-0.00001  sd(per-circuit XEB)=0.0013  theory sd=0.0013 | exact gap>5%: 30% of circuits; sampled gap>5%: 34.7%; spurious(exact<5%, sampled>5%): 4.8%
+last3: bias=-0.00001  sd(per-circuit XEB)=0.0013  theory sd=0.0013 | exact gap>5%: 90% of circuits; sampled gap>5%: 91.5%; spurious(exact<5%, sampled>5%): 1.6%
+experiment-level: exact Delta=+0.0653 | Delta_hat mean=+0.0653 sd=0.0008  z=79.8 | share(Delta_hat>=0.01)=100.0%  share(Delta_hat<=0)=0.0%  | gap_hat stat=0.0385 last3=0.1038

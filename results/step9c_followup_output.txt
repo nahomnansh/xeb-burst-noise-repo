@@ -1,0 +1,12 @@
+S9c follow-up: 60 circuits (seeds 7000..7059), n=6, depth 18, burst = last 3 layers
+-- eps_bar-equivalent 0.005
+depol : F_stat=0.491 gap_stat=+0.0360 gap_burst=+0.0942 | Delta=+0.0583 (SE 0.0030, z +19.4) dF=-0.0112
+ad    : F_stat=0.627 gap_stat=+0.0183 gap_burst=+0.0368 | Delta=+0.0185 (SE 0.0054, z +3.4) dF=-0.0263
+rx    : F_stat=0.400 gap_stat=-0.0337 gap_burst=+0.0495 | Delta=+0.0832 (SE 0.0306, z +2.7) dF=-0.0198
+rz    : F_stat=0.187 gap_stat=+0.0501 gap_burst=+0.6852 | Delta=+0.6351 (SE 0.1306, z +4.9) dF=-0.0127
+-- eps_bar-equivalent 0.002
+depol : F_stat=0.751 gap_stat=+0.0148 gap_burst=+0.0356 | Delta=+0.0208 (SE 0.0011, z +19.3) dF=-0.0059
+ad    : F_stat=0.829 gap_stat=+0.0074 gap_burst=+0.0136 | Delta=+0.0062 (SE 0.0018, z +3.4) dF=-0.0136
+rx    : F_stat=0.689 gap_stat=-0.0118 gap_burst=+0.0151 | Delta=+0.0269 (SE 0.0122, z +2.2) dF=-0.0128
+rz    : F_stat=0.503 gap_stat=+0.0519 gap_burst=+0.2677 | Delta=+0.2159 (SE 0.0325, z +6.6) dF=-0.0235
+elapsed 104 s

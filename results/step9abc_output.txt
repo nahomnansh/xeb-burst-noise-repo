@@ -1,0 +1,22 @@
+stationary: F=0.4913 gap=0.0381
+
+=== S9a: p_burst < 1 (exact mixture) ===
+p=1.0   F_mix-F_stat=-0.0111 (SE 0.0005, z -23.5) | Delta_mix=+0.0654 (SE 0.0062) | gap_ON=0.1035 gap_OFF=0.1035 (stat 0.0381)
+p=0.3   F_mix-F_stat=+0.0578 (SE 0.0004, z +147.2) | Delta_mix=+0.0216 (SE 0.0029) | gap_ON=0.3914 gap_OFF=0.0194 (stat 0.0381)
+p=0.1   F_mix-F_stat=+0.1413 (SE 0.0003, z +433.0) | Delta_mix=-0.0119 (SE 0.0021) | gap_ON=1.4958 gap_OFF=0.0194 (stat 0.0381)
+p=0.05  F_mix-F_stat=+0.1742 (SE 0.0003, z +572.6) | Delta_mix=-0.0178 (SE 0.0025) | gap_ON=0.6660 gap_OFF=0.0194 (stat 0.0381)
+
+=== S9b: TLS preset (one qubit elevated from t_b to end, f=0.5) ===
+qubit 0, t_b= 0: Delta=-0.0041 (SE 0.0041, z -1.0) dF=+0.0045
+qubit 0, t_b= 6: Delta=+0.0049 (SE 0.0048, z +1.0) dF=-0.0041
+qubit 0, t_b=12: Delta=+0.0271 (SE 0.0060, z +4.5) dF=-0.0075
+qubit 2, t_b= 0: Delta=-0.0015 (SE 0.0012, z -1.2) dF=-0.0035
+qubit 2, t_b= 6: Delta=+0.0098 (SE 0.0019, z +5.2) dF=-0.0089
+qubit 2, t_b=12: Delta=+0.0335 (SE 0.0046, z +7.3) dF=-0.0104
+
+=== S9c: non-Pauli noise, last-3-layer burst vs stationary (same bookkeeping) ===
+depol : F_stat=0.491 gap_stat=+0.0381 | Delta=+0.0654 (SE 0.0062, z +10.6) dF=-0.0111
+ad    : F_stat=0.629 gap_stat=+0.0206 | Delta=+0.0179 (SE 0.0099, z +1.8) dF=-0.0262
+rx    : F_stat=0.400 gap_stat=-0.0102 | Delta=+0.1287 (SE 0.0595, z +2.2) dF=-0.0242
+rz    : F_stat=0.175 gap_stat=-0.0712 | Delta=+0.7910 (SE 0.2521, z +3.1) dF=-0.0193
+elapsed 80 s

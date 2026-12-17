@@ -1,0 +1,29 @@
+{
+  "git_commit": null,
+  "git_dirty": true,
+  "sweep": {
+    "qubit_counts": [
+      10
+    ],
+    "depths": [
+      30
+    ],
+    "eps_values": [
+      0.001,
+      0.005,
+      0.02
+    ],
+    "circuits_per_setting": 3,
+    "seed": 1,
+    "noise_model": "stationary Cirq depolarizing probability after every 1- or 2-qubit gate",
+    "simulation": "exact local-channel density matrix, n <= 10",
+    "summary_csv": "fidelity_xeb_summary.csv",
+    "raw_csv": "fidelity_xeb_raw.csv",
+    "plot": "fidelity_xeb.png",
+    "max_relative_error_by_eps": {
+      "0.001": 0.019851145096679877,
+      "0.005": 0.131170097100854,
+      "0.02": 0.4410555536843966
+    }
+  }
+}

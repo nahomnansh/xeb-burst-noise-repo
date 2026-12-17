@@ -1,0 +1,18 @@
+--- (A) exact density-matrix vs trajectory, same Step-5 circuits (n=6, d=18, eps_bar=0.005, 20 circuits)
+CZ, Step-5 circuits, EXACT                     gap_stat=0.0381 gap_last3=0.1035 Delta=+0.0654 SE 0.0062 z=10.6  F_stat=0.491 dF=-0.0111
+   trajectory Step 5 (tb15, eps .005): Delta=+0.0650 SE 0.0064
+   trajectory Step 5 (tb15, eps .005): Delta=+0.0669 SE 0.0061
+--- (B) different circuit seeds, same CZ ensemble
+CZ, NEW circuit seeds, EXACT                   gap_stat=0.0296 gap_last3=0.0811 Delta=+0.0515 SE 0.0050 z=10.3  F_stat=0.491 dF=-0.0113
+--- (C) different entangler: fSim(pi/2, pi/6) instead of CZ
+fSim(pi/2,pi/6), eps_bar=0.005, EXACT          gap_stat=0.0064 gap_last3=0.0608 Delta=+0.0543 SE 0.0046 z=11.7  F_stat=0.485 dF=-0.0086
+fSim(pi/2,pi/6), eps_bar=0.002, EXACT          gap_stat=0.0039 gap_last3=0.0238 Delta=+0.0199 SE 0.0017 z=11.7  F_stat=0.748 dF=-0.0044
+--- (D) negative control: burst in FIRST 3 layers (same budget), CZ
+   first3 Delta = -0.0186   (late burst gave +; sign must differ)
+--- (E) indexing at odd n=7 and burst membership
+   n=7 depth=14, gates=140, burst gates=11, membership consistent: True
+--- (F) Porter-Thomas at depth 3n (mean over 10 circuits of 2^n*sum p^2; Haar ~ 2)
+   n=6 depth=18: 1.951
+   n=8 depth=24: 2.049
+   n=10 depth=30: 2.033
+elapsed 55 s
